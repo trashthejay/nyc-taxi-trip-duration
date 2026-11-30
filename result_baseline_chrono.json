@@ -1,0 +1,10 @@
+{
+ "name": "baseline",
+ "split": "chrono",
+ "train_rows": 968755,
+ "rounds": 60,
+ "full_test_rows": 482803,
+ "full_test_rmsle": 0.4147381546472158,
+ "clean_test_rows": 480491,
+ "clean_test_rmsle": 0.4132127050883451
+}
