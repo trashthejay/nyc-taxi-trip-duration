@@ -1,6 +1,6 @@
 DS675 Milestone 4 - NYC Taxi Trip Duration
 
-Group project (Jason Kaminski, Kevin, Jae). The goal is to predict taxi trip duration, scored with RMSLE.
+Group project (Jason Kaminski, Kevin Sicat, Jae ho Chung). The goal is to predict taxi trip duration, scored with RMSLE.
 
 This part (Part A) is the data prep and the baseline model that the other parts build on.
 
