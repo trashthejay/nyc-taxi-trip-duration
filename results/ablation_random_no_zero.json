@@ -1,0 +1,18 @@
+{
+ "config": "no_zero",
+ "label": "- zero-distance filter",
+ "split": "random",
+ "params": {
+  "max_depth": 10,
+  "min_child_weight": 10
+ },
+ "rounds": 416,
+ "valid_rmsle": 0.3876538847230966,
+ "train_rows": 1160161,
+ "n_features": 23,
+ "full_test_rows": 291729,
+ "full_test_rmsle": 0.39139483121907936,
+ "clean_test_rows": 290512,
+ "clean_test_rmsle": 0.3902228841600618,
+ "minutes": 1.5
+}

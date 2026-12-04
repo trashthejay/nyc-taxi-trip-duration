@@ -1,0 +1,18 @@
+{
+ "config": "partA",
+ "label": "+ cleaning (Part A baseline)",
+ "split": "random",
+ "params": {
+  "max_depth": 10,
+  "min_child_weight": 10
+ },
+ "rounds": 383,
+ "valid_rmsle": 0.38933743392433223,
+ "train_rows": 1158096,
+ "n_features": 23,
+ "full_test_rows": 291729,
+ "full_test_rmsle": 0.39446653990143343,
+ "clean_test_rows": 290512,
+ "clean_test_rmsle": 0.3932705688992068,
+ "minutes": 1.4
+}

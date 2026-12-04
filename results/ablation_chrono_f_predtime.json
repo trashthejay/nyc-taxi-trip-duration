@@ -1,0 +1,18 @@
+{
+ "config": "f_predtime",
+ "label": "box + passengers only",
+ "split": "chrono",
+ "params": {
+  "max_depth": 12,
+  "min_child_weight": 50
+ },
+ "rounds": 273,
+ "valid_rmsle": 0.3895066275928179,
+ "train_rows": 971833,
+ "n_features": 23,
+ "full_test_rows": 482803,
+ "full_test_rmsle": 0.40256957360728557,
+ "clean_test_rows": 480491,
+ "clean_test_rmsle": 0.4009020616849928,
+ "minutes": 1.2
+}

@@ -1,0 +1,18 @@
+{
+ "config": "wx",
+ "label": "+ prior-day weather",
+ "split": "random",
+ "params": {
+  "max_depth": 10,
+  "min_child_weight": 10
+ },
+ "rounds": 1077,
+ "valid_rmsle": 0.3782565192760356,
+ "train_rows": 1160161,
+ "n_features": 29,
+ "full_test_rows": 291729,
+ "full_test_rmsle": 0.38096659586219767,
+ "clean_test_rows": 290512,
+ "clean_test_rmsle": 0.379940800643223,
+ "minutes": 4.8
+}

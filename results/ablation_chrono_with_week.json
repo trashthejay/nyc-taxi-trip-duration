@@ -1,0 +1,18 @@
+{
+ "config": "with_week",
+ "label": "Part A baseline with week of year",
+ "split": "chrono",
+ "params": {
+  "max_depth": 12,
+  "min_child_weight": 50
+ },
+ "rounds": 137,
+ "valid_rmsle": 0.3955255402246425,
+ "train_rows": 968755,
+ "n_features": 24,
+ "full_test_rows": 482803,
+ "full_test_rmsle": 0.40579319041186934,
+ "clean_test_rows": 480491,
+ "clean_test_rmsle": 0.4042772937798367,
+ "minutes": 0.8
+}
