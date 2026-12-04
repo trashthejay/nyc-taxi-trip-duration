@@ -1,3 +1,6 @@
+# Written with the help of Claude (Anthropic's AI assistant).
+# Experiments chosen and results checked by Jae Ho Chung.
+
 # Part A baseline: XGBoost with Fodor's settings, then a small tuning loop.
 # Sources:
 #  - settings and xgb.train: Fodor's notebook cells 43 and 44

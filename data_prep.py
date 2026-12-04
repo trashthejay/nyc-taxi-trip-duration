@@ -1,3 +1,6 @@
+# Written with the help of Claude (Anthropic's AI assistant).
+# Experiments chosen and results checked by Jae Ho Chung.
+
 # Part A data prep: load, split, clean, features.
 # Sources:
 #  - loading, haversine, dummy manhattan, bearing, time features: Fodor's notebook

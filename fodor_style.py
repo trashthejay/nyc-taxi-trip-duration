@@ -1,3 +1,6 @@
+# Written with the help of Claude (Anthropic's AI assistant).
+# Experiments chosen and results checked by Jae Ho Chung.
+
 # Fodor-style reference run. Only for the "historical reference" row in our comparison.
 # It is NOT our baseline. Differences from our pipeline (the reasons the score looks better):
 #   - no cleaning

@@ -50,3 +50,5 @@ Week of the year is left out (ISO week 53 for Jan 1-3, and May-June weeks never 
 Fodor-style reference (python fodor_style.py): 0.3939 on its own 20% validation rows. It uses Fodor's speed averages, which are made from the real trip durations of all rows, so it leaks. Only a reference.
 
 We left out Fodor's speed averages (they use the real trip duration) and the OSRM features (the data link is dead).
+
+Code written with the help of Claude (Anthropic's AI assistant). Experiments chosen and results checked by Jae Ho Chung.
