@@ -129,7 +129,6 @@ def make_features(df, pca, km):
 
     t = df.pickup_datetime
     out["pickup_weekday"] = t.dt.weekday
-    out["pickup_weekofyear"] = t.dt.isocalendar().week.astype(int)
     out["pickup_hour"] = t.dt.hour
     out["pickup_minute"] = t.dt.minute
     out["pickup_week_hour"] = out["pickup_weekday"] * 24 + out["pickup_hour"]

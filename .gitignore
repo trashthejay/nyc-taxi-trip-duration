@@ -1,5 +1,6 @@
 NYC.csv
-*.csv
+train.csv
+test.csv
 __pycache__/
 *.pyc
 .ipynb_checkpoints/

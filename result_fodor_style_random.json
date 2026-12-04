@@ -1,0 +1,10 @@
+{
+ "name": "fodor_style",
+ "split": "random",
+ "features": 56,
+ "train_rows": 1166915,
+ "valid_rows": 291729,
+ "rounds": 60,
+ "valid_rmsle": 0.3939020143885761,
+ "seconds": 12
+}

@@ -4,7 +4,7 @@
  "train_rows": 1158096,
  "rounds": 60,
  "full_test_rows": 291729,
- "full_test_rmsle": 0.3989743396475875,
+ "full_test_rmsle": 0.40495376037843134,
  "clean_test_rows": 290512,
- "clean_test_rmsle": 0.3978921852179114
+ "clean_test_rmsle": 0.4035395792870335
 }

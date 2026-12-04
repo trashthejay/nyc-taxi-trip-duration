@@ -2,9 +2,9 @@
  "name": "tuned",
  "split": "random",
  "train_rows": 1158096,
- "rounds": 551,
+ "rounds": 713,
  "full_test_rows": 291729,
- "full_test_rmsle": 0.38513818952062007,
+ "full_test_rmsle": 0.39560756701503913,
  "clean_test_rows": 290512,
- "clean_test_rmsle": 0.3838828599510878
+ "clean_test_rmsle": 0.39439474391735746
 }
