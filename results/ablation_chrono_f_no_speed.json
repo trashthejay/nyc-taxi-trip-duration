@@ -1,0 +1,18 @@
+{
+ "config": "f_no_speed",
+ "label": "all filters except speed",
+ "split": "chrono",
+ "params": {
+  "max_depth": 12,
+  "min_child_weight": 50
+ },
+ "rounds": 356,
+ "valid_rmsle": 0.3901806493754002,
+ "train_rows": 968846,
+ "n_features": 23,
+ "full_test_rows": 482803,
+ "full_test_rmsle": 0.4050089049817713,
+ "clean_test_rows": 480491,
+ "clean_test_rmsle": 0.4034143398740268,
+ "minutes": 1.3
+}

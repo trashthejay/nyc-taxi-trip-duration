@@ -1,0 +1,18 @@
+{
+ "config": "raw",
+ "label": "Part A features, no cleaning",
+ "split": "chrono",
+ "params": {
+  "max_depth": 12,
+  "min_child_weight": 50
+ },
+ "rounds": 317,
+ "valid_rmsle": 0.3898126216607997,
+ "train_rows": 975841,
+ "n_features": 23,
+ "full_test_rows": 482803,
+ "full_test_rmsle": 0.40242508525947124,
+ "clean_test_rows": 480491,
+ "clean_test_rmsle": 0.4015022227718574,
+ "minutes": 1.2
+}

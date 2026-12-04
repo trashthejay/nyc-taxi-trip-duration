@@ -1,0 +1,18 @@
+{
+ "config": "wx_oracle",
+ "label": "(same-day weather, oracle)",
+ "split": "chrono",
+ "params": {
+  "max_depth": 12,
+  "min_child_weight": 50
+ },
+ "rounds": 316,
+ "valid_rmsle": 0.39026512342490144,
+ "train_rows": 970433,
+ "n_features": 29,
+ "full_test_rows": 482803,
+ "full_test_rmsle": 0.40127645920303784,
+ "clean_test_rows": 480491,
+ "clean_test_rmsle": 0.39949539934699346,
+ "minutes": 1.4
+}

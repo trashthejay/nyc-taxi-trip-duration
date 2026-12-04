@@ -1,0 +1,18 @@
+{
+ "config": "f_no_12h",
+ "label": "all filters except 12-hour cap",
+ "split": "chrono",
+ "params": {
+  "max_depth": 12,
+  "min_child_weight": 50
+ },
+ "rounds": 391,
+ "valid_rmsle": 0.39023792540876384,
+ "train_rows": 970054,
+ "n_features": 23,
+ "full_test_rows": 482803,
+ "full_test_rmsle": 0.4050381422157854,
+ "clean_test_rows": 480491,
+ "clean_test_rmsle": 0.4034223092618916,
+ "minutes": 1.5
+}
