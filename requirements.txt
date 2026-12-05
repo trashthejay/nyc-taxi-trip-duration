@@ -2,3 +2,7 @@ numpy
 pandas
 scikit-learn
 xgboost
+geopandas
+shapely
+pyarrow
+matplotlib
