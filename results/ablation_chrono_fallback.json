@@ -1,0 +1,18 @@
+{
+ "config": "fallback",
+ "label": "+ CDTA/borough fallback",
+ "split": "chrono",
+ "params": {
+  "max_depth": 12,
+  "min_child_weight": 50
+ },
+ "rounds": 358,
+ "valid_rmsle": 0.3886926111477263,
+ "train_rows": 970433,
+ "n_features": 26,
+ "full_test_rows": 482803,
+ "full_test_rmsle": 0.4012466122410818,
+ "clean_test_rows": 480491,
+ "clean_test_rmsle": 0.39982088686380257,
+ "minutes": 1.7
+}

@@ -1,0 +1,18 @@
+{
+ "config": "nta",
+ "label": "+ NTA-pair averages",
+ "split": "chrono",
+ "params": {
+  "max_depth": 12,
+  "min_child_weight": 50
+ },
+ "rounds": 307,
+ "valid_rmsle": 0.3889219576192726,
+ "train_rows": 970433,
+ "n_features": 26,
+ "full_test_rows": 482803,
+ "full_test_rmsle": 0.4019287822595429,
+ "clean_test_rows": 480491,
+ "clean_test_rmsle": 0.40059733546322013,
+ "minutes": 2.3
+}

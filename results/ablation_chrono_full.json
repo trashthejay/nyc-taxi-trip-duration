@@ -1,0 +1,18 @@
+{
+ "config": "full",
+ "label": "+ prior-day weather (full model)",
+ "split": "chrono",
+ "params": {
+  "max_depth": 12,
+  "min_child_weight": 50
+ },
+ "rounds": 323,
+ "valid_rmsle": 0.389083118766862,
+ "train_rows": 970433,
+ "n_features": 32,
+ "full_test_rows": 482803,
+ "full_test_rmsle": 0.3999682967030557,
+ "clean_test_rows": 480491,
+ "clean_test_rmsle": 0.39847614319123414,
+ "minutes": 2.5
+}
