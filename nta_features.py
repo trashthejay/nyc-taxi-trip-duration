@@ -82,13 +82,16 @@ def fit_encode(train, test, k, fallback=True, n_folds=5, min_count=1):
 # Part C interface (see nta_features_stub.py, written by Jason).
 MIN_TRIPS = BEST_K
 BORO_CODES = {"Manhattan": 1, "Bronx": 2, "Brooklyn": 3, "Queens": 4, "Staten Island": 5}
-_RENAME = {"nta_te": "nta_pair_mean_log_dur", "nta_te_level": "nta_pair_level",
-           "nta_te_logcount": "nta_pair_log_count"}
 
 
 def _part_c_frame(te, rows):
-    """Rename encoder columns to the stub's names and add borough codes (0 = outside NYC)."""
-    out = te.rename(columns=_RENAME)
+    """Pair average plus borough codes (0 = outside NYC).
+
+    The fallback level and trip count are left out: on training rows they come from
+    4/5 of the data (out-of-fold) and on test rows from all of it, so they do not mean
+    the same thing in both and made the Part C time-split score worse (Jason's check).
+    """
+    out = te[["nta_te"]].rename(columns={"nta_te": "nta_pair_mean_log_dur"})
     out["pickup_borough_code"] = rows["pu_boro"].map(BORO_CODES).fillna(0).to_numpy()
     out["dropoff_borough_code"] = rows["do_boro"].map(BORO_CODES).fillna(0).to_numpy()
     return out.astype("float32")

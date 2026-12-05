@@ -40,14 +40,13 @@ Training rows get out-of-fold values: the rows are split into 5 folds (seed 1987
 build_nta_features(train_df, other_dfs, fallback=True) returns (train_feats, [other_feats, ...]), each with the same index as its input, numeric columns only:
 
 nta_pair_mean_log_dur    average log trip duration of the pair
-nta_pair_log_count       log(1 + training trips) of the pair used
-nta_pair_level           fallback=True only: 0 NTA pair, 1 CDTA pair, 2 borough pair, 3 global average
 pickup_borough_code      1 Manhattan, 2 Bronx, 3 Brooklyn, 4 Queens, 5 Staten Island, 0 outside NYC
 dropoff_borough_code     same codes
 
 fallback=True: the first level with at least 50 training trips is used, so there are no NaN.
 fallback=False ("+ NTA-pair averages"): NTA pair only; pairs with fewer than 50 training trips are NaN (XGBoost handles NaN).
 The borough codes are model features in both rows, and partC_errors.py uses pickup_borough_code for the error breakdown by borough.
+The fallback level and the pair's trip count are not returned. On training rows they come from 4/5 of the data (out-of-fold) and on test rows from all of it, so they do not mean the same thing in both; with them the time-split score got worse (0.4020 -> 0.4038). Dropping them was Jason's finding in the PR #2 review.
 
 Result (April validation, fit on cleaned Jan-Mar, RMSLE, tuning_nta.csv)
 
@@ -70,6 +69,6 @@ Map: most of the Bronx and Staten Island are grey (fewer than 50 pickups Jan-Apr
 
 Notes
 
-Training rows' counts come from 4/5 of the training data (out-of-fold), so nta_pair_log_count is slightly lower on training rows than on test rows.
+tuning_nta.csv was made with fit_encode(), which also gives the level and count columns; build_nta_features() returns only the pair average and borough codes.
 If NYC.csv changes, delete zones.parquet so it is rebuilt.
 Environment used for tuning_nta.csv and coverage_nta.csv: Python 3.10, XGBoost 3.2.0, scikit-learn 1.3.0, pandas 2.0.3, numpy 1.26.3, geopandas 1.1.4, shapely 2.1.2.
