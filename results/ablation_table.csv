@@ -4,6 +4,9 @@ chrono,+ cleaning (Part A baseline),968755,356,0.3901,0.4044,0.4028
 chrono,- zero-distance filter,970433,334,0.3894,0.402,0.4003
 chrono,+ prior-day weather,970433,316,0.3895,0.4005,0.3989
 chrono,"(same-day weather, oracle)",970433,316,0.3903,0.4013,0.3995
+chrono,+ NTA-pair averages,970433,307,0.3889,0.4019,0.4006
+chrono,+ CDTA/borough fallback,970433,358,0.3887,0.4012,0.3998
+chrono,+ prior-day weather (full model),970433,323,0.3891,0.4,0.3985
 chrono,box + passengers only,971833,273,0.3895,0.4026,0.4009
 chrono,all filters except 12-hour cap,970054,391,0.3902,0.405,0.4034
 chrono,all filters except speed,968846,356,0.3902,0.405,0.4034
@@ -11,4 +14,5 @@ chrono,Part A baseline with week of year,968755,137,0.3955,0.4058,0.4043
 random,+ cleaning (Part A baseline),1158096,383,0.3893,0.3945,0.3933
 random,- zero-distance filter,1160161,416,0.3877,0.3914,0.3902
 random,+ prior-day weather,1160161,1077,0.3783,0.381,0.3799
+random,+ prior-day weather (full model),1160161,833,0.3774,0.3812,0.3802
 random,"(control: day of year, no weather)",1160161,909,0.3762,0.3808,0.3798
